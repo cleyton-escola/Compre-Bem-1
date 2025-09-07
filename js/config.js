@@ -6,7 +6,9 @@ const CONFIG = {
         COLUMNS: {
             NOME: 'nome_mercadoria',
             DESCRICAO: 'descricao',
-            VALOR: 'valor'
+            CUSTO: 'custo',
+            VALOR: 'valor',
+            FILIAL: 'filial'
         }
     },
     MESSAGES: {
