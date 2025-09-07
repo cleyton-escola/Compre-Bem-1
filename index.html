@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compre Bem - Cadastro de Produtos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Cadastro de Produtos da Compre Bem</h1>
+    </header>
+
+    <main>
+        <div class="card-config">
+            <h2>Conexão com o Banco</h2>
+            <form id="form-config">
+                <label for="urlSupabase">URL do Supabase:</label>
+                <input type="text" id="urlSupabase" placeholder="Cole a URL aqui..." required>
+
+                <label for="apiKey">Chave Secreta (API Key):</label>
+                <input type="password" id="apiKey" placeholder="Digite a chave aqui..." required>
+
+                <button type="submit">Conectar</button>
+            </form>
+        </div>
+
+        <div class="card-cadastro hidden">
+            <h2>Novo Produto</h2>
+            <form id="form-cadastro">
+                <label for="nomeProduto">Nome do Produto:</label>
+                <input type="text" id="nomeProduto" placeholder="Ex: Chocolate ao Leite" required>
+
+                <label for="descricaoProduto">Descrição:</label>
+                <textarea id="descricaoProduto" placeholder="Ex: Barrinha de 100g, com amêndoas..."></textarea>
+
+                <label for="valorProduto">Valor:</label>
+                <input type="number" id="valorProduto" placeholder="Ex: 5.50" required>
+
+                <button type="submit">Cadastrar Produto</button>
+            </form>
+        </div>
+
+
+        <div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Descrição</th>
+                        <th>Valor</th>
+                    </tr>
+                </thead>
+                <tbody id="produtos-table">
+                    <!-- Aqui os produtos cadastrados serão inseridos -->
+                    <tr>
+                        <td>Chocolate ao Leite</td>
+                        <td>Barrinha de 100g, com amêndoas...</td>
+                        <td>R$ 5,50</td>
+                    </tr>
+                    <tr>
+                        <td>Chocolate ao Leite</td>
+                        <td>Barrinha de 100g, com amêndoas...</td>
+                        <td>R$ 5,50</td>
+                    </tr>
+                    <tr>
+                        <td>Chocolate ao Leite</td>
+                        <td>Barrinha de 100g, com amêndoas...</td>
+                        <td>R$ 5,50</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
