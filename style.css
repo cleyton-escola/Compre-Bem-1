@@ -1,104 +1,17 @@
-html {
-	height: 100%;
-	width: 100%;
-}
 
-body {
-	font-family: Arial, sans-serif;
-	background-color: #f0f0f0;
-	margin: 0;
-	padding: 0;
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	flex-direction: column;
-	height: 100vh;
-}
+/* 
+Este arquivo foi reorganizado em múltiplos arquivos para melhor organização:
+- css/reset.css - Reset e normalização
+- css/layout.css - Layout e estrutura
+- css/components.css - Componentes reutilizáveis
+- css/theme.css - Tema e variáveis
 
-header {
-	background-color: #4CAF50;
-	color: white;
-	padding: 20px;
-	width: 100%;
-	text-align: center;
-}
+Para manter compatibilidade, importando todos os arquivos aqui.
+*/
 
-main {
-	display: flex;
-	flex-direction: column;
-	gap: 20px;
-	padding: 20px;
-}
+@import url('css/reset.css');
+@import url('css/layout.css');
+@import url('css/components.css');
+@import url('css/theme.css');
 
-.card-config,
-.card-cadastro,
-.card-produtos {
-	background-color: white;
-	padding: 30px;
-	border-radius: 10px;
-	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-	width: 300px;
-	text-align: center;
-}
-
-.produtos-table {
-	width: 100%;
-	border-collapse: collapse;
-	margin-top: 15px;
-}
-
-.produtos-table th,
-.produtos-table td {
-	padding: 10px;
-	text-align: left;
-	border-bottom: 1px solid #ddd;
-}
-
-.produtos-table th {
-	background-color: #f8f9fa;
-	font-weight: bold;
-	color: #333;
-}
-
-.produtos-table tr:hover {
-	background-color: #f5f5f5;
-}
-
-h2 {
-	color: #333;
-}
-
-label {
-	display: block;
-	margin-top: 10px;
-	text-align: left;
-	font-weight: bold;
-}
-
-input,
-textarea {
-	width: 90%;
-	padding: 8px;
-	margin-top: 5px;
-	border: 1px solid #ccc;
-	border-radius: 5px;
-}
-
-button {
-	background-color: #4CAF50;
-	color: white;
-	border: none;
-	padding: 10px 20px;
-	margin-top: 20px;
-	border-radius: 5px;
-	cursor: pointer;
-	font-size: 16px;
-}
-
-button:hover {
-	background-color: #45a049;
-}
-
-.hidden {
-	display: none;
-}
+/* Estilos específicos adicionais podem ser adicionados aqui */
