@@ -43,6 +43,29 @@ main {
 	text-align: center;
 }
 
+.produtos-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 15px;
+}
+
+.produtos-table th,
+.produtos-table td {
+	padding: 10px;
+	text-align: left;
+	border-bottom: 1px solid #ddd;
+}
+
+.produtos-table th {
+	background-color: #f8f9fa;
+	font-weight: bold;
+	color: #333;
+}
+
+.produtos-table tr:hover {
+	background-color: #f5f5f5;
+}
+
 h2 {
 	color: #333;
 }
