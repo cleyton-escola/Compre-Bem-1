@@ -30,16 +30,11 @@ main {
 	padding: 20px;
 }
 
-table {
-	background-color: #9ab69b;
-	border: 2px solid black;
-	border-collapse: collapse;
 
-
-}
 
 .card-config,
-.card-cadastro {
+.card-cadastro,
+.card-produtos {
 	background-color: white;
 	padding: 30px;
 	border-radius: 10px;
