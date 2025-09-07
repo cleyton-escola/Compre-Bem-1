@@ -39,7 +39,7 @@ class ProdutoManager {
             const { data, error } = await supabase
                 .from(CONFIG.SUPABASE.TABLE_NAME)
                 .select('*')
-                .order('id', { ascending: false });
+                .order('created_at', { ascending: false });
 
             if (error) {
                 throw error;

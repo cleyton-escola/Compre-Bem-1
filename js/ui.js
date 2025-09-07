@@ -44,7 +44,7 @@ class UIManager {
         alert(message); // Por enquanto usando alert, pode ser melhorado
     }
 
-    // Adicionar produto à tabela
+    // Adicionar produto à tabela (no início para mostrar mais recentes primeiro)
     addProductToTable(produto) {
         const row = document.createElement('tr');
         row.innerHTML = `
@@ -52,7 +52,8 @@ class UIManager {
             <td class="table__cell">${produto.descricao || '-'}</td>
             <td class="table__cell table__cell--value">R$ ${produto.valor.toFixed(2).replace('.', ',')}</td>
         `;
-        this.elements.produtosTableBody.appendChild(row);
+        // Inserir no início da tabela (primeiro filho)
+        this.elements.produtosTableBody.insertBefore(row, this.elements.produtosTableBody.firstChild);
     }
 
     // Limpar tabela de produtos
